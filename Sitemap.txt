@@ -1,0 +1,28 @@
+task_tracker/
+├── __init__.py
+├── main.py                     # Entry point. Creates MainWindow, model, widget container, and popup stack.
+├── models.py                   # Data operations and business logic layer (CSV I/O, task/progress updates).
+├── task_tracker.csv            # Persistent storage of all tasks and progress bars.
+├── utils.py                    # Expression parsing/validation, progress calculations, helper conversions.
+│
+├── shared/                     # Reusable components across UI pages.
+│   ├── __init__.py
+│   ├── ui_components.py        # Themed widgets, common frames/labels, custom progress bar.
+│   ├── item_operations.py      # Shared CRUD/archive logic.
+│   ├── popup_stack.py          # Popup stack manager for nested editing and temp data storage.
+│   │
+│   └── widgets/                # Popup editor UIs (invoked from multiple pages).
+│       ├── widgets_container.py  # Holds editor instances and registers them with popup stack.
+│       ├── task_editor.py        # Popup to edit a single task's name, logic, and driven/manual status.
+│       └── progress_editor.py    # Popup to edit a single progress bar's name and weighted subitems.
+│
+├── ui/                         # Page controllers for main views.
+│   ├── __init__.py
+│   ├── main_window.py          # Top-level Tkinter window, page navigation, theme setup.
+│   ├── task_widgets.py         # Tasks page: renders task rows, controls, expand/collapse logic.
+│   ├── progress_widgets.py     # Progress Bars page: renders bars, nested items, expand/collapse logic.
+│   └── dialogs.py              # Archive view dialog and any shared popup confirmations.
+│
+├── Sitemap.txt                 # Static text version of sitemap.
+├── Sitemap_Explained.md        # Detailed explanation of file roles and responsibilities.
+└── Overview.md                 # High-level summary of features, architecture, and improvement ideas.

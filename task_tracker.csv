@@ -1,0 +1,41 @@
+ID,Name,Rank,Type,Complete,SubItems,Driven,Evaluated Complete,Progress (%),Archived
+116,Scrolling,111,Task,False,,False,False,,False
+93,Robotics Skills,88,ProgressBar,False,94:1;97:1;111:1,False,,33.33,False
+94,ROS,89,Task,True,,False,True,,False
+95,Ardupilot,90,Task,False,,False,False,,False
+96,Pixhawk,91,Task,False,,False,False,,False
+97,Drone Software,92,Task,False,95 | 96,True,False,,False
+98,RC Hotwheels,94,ProgressBar,False,100:1;101:1;102:1;105:1;109:1,False,,0.0,False
+99,Human Following Robot,112,ProgressBar,False,103:1;104:1;106:1;107:1;108:1;110:1,False,,0.0,False
+100,Hotwheels Mechanics,95,Task,False,,False,False,,False
+101,Micro Gear Aquisition or Manufacturing,96,Task,False,,False,False,,False
+102,Hotwheel PCB,97,Task,False,,False,False,,False
+103,UWB Following,98,Task,False,,False,False,,False
+104,Attach Robot Wheels,99,Task,False,,False,False,,False
+105,Hotwheel Sensor Expirements,100,Task,False,,False,False,,False
+106,BLE Following,101,Task,False,,False,False,,False
+107,GPS RTK Following,102,Task,False,,False,False,,False
+108,CV Following,103,Task,False,,False,False,,False
+109,Hotwheel Sensor Fusion,104,Task,False,,False,False,,False
+110,Human Following Sensor Fusion,105,Task,False,,False,False,,False
+111,Sensor Fusion,106,Task,False,109 | 110,True,False,,False
+112,Project Tracker App,122,ProgressBar,False,116:1;117:1;118:1;119:1;120:1;121:1;122:1;123:1;127:1;134:1;135:1,True,,0.0,False
+117,Mass archive/delete,113,Task,False,,False,False,,False
+118,Create multiple tasks from PB editor,114,Task,False,,False,False,,False
+119,Reorder by type,115,Task,False,,False,False,,False
+120,Improve rendering,116,Task,False,,False,False,,False
+121,Review Jira etc. for features,117,Task,False,,False,False,,False
+122,Add task descriptions,118,Task,False,,False,False,,False
+123,Add hide button for completed tasks,119,Task,False,,False,False,,False
+125,Puzzle Box,120,Task,False,,False,False,,False
+126,Wearable Latching Actuator,121,Task,False,,False,False,,False
+124,Personal Website,126,ProgressBar,False,99:1;125:1;126:1,False,,0.0,False
+127,Page reload on data change,123,Task,False,,False,False,,False
+129,Clock MCU testing,124,Task,False,,False,False,,False
+130,Motor testing,125,Task,False,,False,False,,False
+128,Linear Clock,129,ProgressBar,False,129:1;130:1,False,,0.0,False
+132,Blog posts twice a week,127,Task,False,,False,False,,False
+133,Prepare important documents,128,Task,False,,False,False,,False
+131,Solar Construction Consulting,93,ProgressBar,False,132:1;133:1,False,,0.0,False
+134,Recurring tasks,130,Task,False,,False,False,,False
+135,Horizontally expand/contract sections,131,Task,False,,False,False,,False
